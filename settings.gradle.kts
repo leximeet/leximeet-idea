@@ -3,7 +3,7 @@ import org.jetbrains.intellij.platform.gradle.extensions.intellijPlatform
 rootProject.name = "leximeet-idea"
 
 pluginManagement {
-    plugins { id("org.jetbrains.kotlin.jvm") version "2.3.20" }
+    plugins { id("org.jetbrains.kotlin.jvm") version "2.5.0" }
     repositories {
         // 托管机共享出口易被 Maven Central 限流。镜像提供插件依赖，插件标记仍可从 Portal 获取。
         if (System.getenv("GITHUB_ACTIONS") == "true") {
